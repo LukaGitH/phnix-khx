@@ -54,6 +54,8 @@ NUMBERS: list[dict] = [
     {"key": "max_defrosting_time", "name": "Max Defrosting Time", "address": 1124, "scale": 1.0, "min": 0, "max": 20, "step": 1, "unit": 'min'},
     {"key": "force_switch_mode_time", "name": "Force Switch Mode Time", "address": 1045, "scale": 1.0, "min": 1, "max": 300, "step": 1, "unit": 'min'},
     {"key": "max_outlet_water_temperature", "name": "Max Outlet Water Temperature", "address": 1238, "scale": 0.1, "min": 40, "max": 95, "step": 0.1, "unit": '°C'},
+    {"key": "min_compressor_frequency", "name": "Minimum Compressor Frequency", "address": 1219, "scale": 1.0, "min": 20, "max": 60, "step": 1, "unit": 'Hz', "paired_limit": 1220, "is_minimum": True},
+    {"key": "max_compressor_frequency", "name": "Maximum Compressor Frequency", "address": 1220, "scale": 1.0, "min": 30, "max": 120, "step": 1, "unit": 'Hz', "paired_limit": 1219, "is_minimum": False},
 ]
 
 # (key, name, address, on, off, note)
